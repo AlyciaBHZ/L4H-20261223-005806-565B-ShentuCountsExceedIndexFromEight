@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "6dedc301af7d6ba1c44756e83329cae49873cf5af1886719c15f58d195f96fa7",
-      "source": {
-        "revision": "5de75cf7901c34a70d2868cf1181e1e6ca155d1a",
-        "path": "README.md",
-        "sha256": "d02d58c24a48417e68550ae9e7a27c80d832c81a8115825ab96251c28c0760bd",
-        "authors": [
-          "Buyun Shentu"
-        ],
-        "locator": "OEIS A400093, revision eleven, line 11, first sentence on exceeding the index, with the rule in lines 5 and 6",
-        "prior_credit": "Buyun Shentu introduced the sequence and the growth questions. His revision of December 6 distinguishes the unproved bound on successive terms from the implication it would yield."
-      },
       "reading": {
         "en": {
           "statement": "Set $a(1)=1$, $a(2)=2$ and $a(3)=3$. For every integer $n\\ge4$, let $a(n)$ count the subsets $S\\subseteq\\{1,\\ldots,n-1\\}$ for which $\\sum_{k\\in S}a(k)=n$. Is $a(n)>n$ for every integer $n\\ge8$?",
@@ -35,7 +23,43 @@
           "title": "Shentu 的子集计数是否从第八项起总大于下标",
           "value": "若答案为肯定，从第八项起，后面的权重就不会改变已经算出的对应次数的系数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The inequality is strict at every index from eight on, without a growth hypothesis.",
+        "correspondence": {
+          "conclusion": "All counts starting at the eighth exceed their indices.",
+          "correspondence": "At step n plus one the stored prefix is unchanged on the first n indices. Each member j of the zero-based range selects the previous value at j plus one. Taking the cardinality after filtering its powerset counts each admissible set of indices once. Seeding three indices fixes the requested sequence without assuming the existence of a solution to the recursion. The inequality is strict at every index from eight on, without a growth hypothesis.",
+          "definitions": "Indices are positive integers. Each index may be chosen at most once. Equal values at different indices can be chosen independently, as with $a(1)=a(4)=1$.",
+          "hypotheses": "No extra growth assumptions.",
+          "reviewer": "site-review-FoS6cy6y_OugwhbISat8gMK0gm0uncSr8-MoaXMCS9Y",
+          "scope": "The inequality is strict at every index from eight on, without a growth hypothesis.",
+          "source_statement": "Set $a(1)=1$, $a(2)=2$ and $a(3)=3$. For every integer $n\\ge4$, let $a(n)$ count the subsets $S\\subseteq\\{1,\\ldots,n-1\\}$ for which $\\sum_{k\\in S}a(k)=n$. Is $a(n)>n$ for every integer $n\\ge8$?"
+        },
+        "dependencies": "Finite sets, powersets, sums and natural recursion define the counts. Real functions express the limits or rounded data where applicable. There is no assumed sequence or unproved lemma.",
+        "domains": "Indices are positive integers. Each index may be chosen at most once. Equal values at different indices can be chosen independently, as with $a(1)=a(4)=1$.",
+        "evidence": {
+          "audit_sha256": "436160266542e5461ff7ed8d4a46a48c079fac7dd0389002969a6dd99b99af1d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "10fb08fa850cc4906f672843134bd4193424c035718e69f2d8b27fbc6dc373c7"
+        },
+        "nonvacuity": "The prefix is defined by natural number recursion for every input. The fourth term is one, and the fifth counts two different subsets.",
+        "preparer": "site-publication-5de75cf7901c34a70d2868cf1181e1e6ca155d1a",
+        "reviewer": "site-review-FoS6cy6y_OugwhbISat8gMK0gm0uncSr8-MoaXMCS9Y",
+        "source_sha256": "d02d58c24a48417e68550ae9e7a27c80d832c81a8115825ab96251c28c0760bd",
+        "target_digest": "6dedc301af7d6ba1c44756e83329cae49873cf5af1886719c15f58d195f96fa7"
+      },
+      "source": {
+        "authors": [
+          "Buyun Shentu"
+        ],
+        "locator": "OEIS A400093, revision eleven, line 11, first sentence on exceeding the index, with the rule in lines 5 and 6",
+        "path": "README.md",
+        "prior_credit": "Buyun Shentu introduced the sequence and the growth questions. His revision of December 6 distinguishes the unproved bound on successive terms from the implication it would yield.",
+        "revision": "5de75cf7901c34a70d2868cf1181e1e6ca155d1a",
+        "sha256": "d02d58c24a48417e68550ae9e7a27c80d832c81a8115825ab96251c28c0760bd"
+      },
+      "state": "ready",
+      "target_digest": "6dedc301af7d6ba1c44756e83329cae49873cf5af1886719c15f58d195f96fa7"
     }
   }
 }
