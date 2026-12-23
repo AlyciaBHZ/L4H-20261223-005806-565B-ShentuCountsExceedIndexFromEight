@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-005806-565B-ShentuCountsExceedIndexFromEight",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6dedc301af7d6ba1c44756e83329cae49873cf5af1886719c15f58d195f96fa7",
+      "source": {
+        "revision": "5de75cf7901c34a70d2868cf1181e1e6ca155d1a",
+        "path": "README.md",
+        "sha256": "d02d58c24a48417e68550ae9e7a27c80d832c81a8115825ab96251c28c0760bd",
+        "authors": [
+          "Buyun Shentu"
+        ],
+        "locator": "OEIS A400093, revision eleven, line 11, first sentence on exceeding the index, with the rule in lines 5 and 6",
+        "prior_credit": "Buyun Shentu introduced the sequence and the growth questions. His revision of December 6 distinguishes the unproved bound on successive terms from the implication it would yield."
+      },
+      "reading": {
+        "en": {
+          "statement": "Set $a(1)=1$, $a(2)=2$ and $a(3)=3$. For every integer $n\\ge4$, let $a(n)$ count the subsets $S\\subseteq\\{1,\\ldots,n-1\\}$ for which $\\sum_{k\\in S}a(k)=n$. Is $a(n)>n$ for every integer $n\\ge8$?",
+          "title": "Do Shentu's subset counts exceed their indices from the eighth term on?",
+          "value": "A positive answer would ensure that later terms cannot change the coefficient already counted at a given large index."
+        },
+        "zh": {
+          "statement": "取 $a(1)=1$、$a(2)=2$、$a(3)=3$。对每个整数 $n\\ge4$，记 $a(n)$ 为满足 $\\sum_{k\\in S}a(k)=n$ 的下标子集 $S\\subseteq\\{1,\\ldots,n-1\\}$ 的个数。是否对每个整数 $n\\ge8$ 都有 $a(n)>n$？",
+          "title": "Shentu 的子集计数是否从第八项起总大于下标",
+          "value": "若答案为肯定，从第八项起，后面的权重就不会改变已经算出的对应次数的系数。"
+        }
+      }
+    }
+  }
 }
